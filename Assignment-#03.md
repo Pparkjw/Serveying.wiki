@@ -1,6 +1,6 @@
 스크립트  
 
-'library(sf)  
+library(sf)  
 library(tidyverse)  
 library(tmap)  
 
@@ -52,7 +52,6 @@ con %>%
 
 con %>%   
   dbDisconnect()  
-'
 
 
 1.
